@@ -16,7 +16,9 @@
     "test:e2e:report": "playwright show-report",
     "lint": "eslint . --ext .js,.jsx,.ts,.tsx",
     "format": "prettier --write .",
-    "scan": "npm audit --audit-level=moderate"
+    "scan": "npm audit --audit-level=moderate",
+    "build:backend": "node tools/instrument-backend.js",
+    "start:backend": "node dist/server.js"
   },
   "repository": {
     "type": "git",
@@ -40,6 +42,7 @@
     "@playwright/test": "^1.52.0",
     "eslint": "^9.27.0",
     "husky": "^9.1.7",
+    "istanbul-lib-instrument": "^6.0.3",
     "jest": "^30.5.2",
     "lint-staged": "^16.0.0",
     "prettier": "^3.5.3",
